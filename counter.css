@@ -1,0 +1,72 @@
+* {
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+      
+      
+    }
+
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: mistyrose; 
+      background: url(colourful-math-numbers-letters-frame-with-copy-space-top-view.jpg);
+      background-size: 1340px;
+
+      
+      
+    }
+
+    .card {
+      padding: 30px;
+      border-radius: 20px;
+      text-align: center;
+      width: 280px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+      background: url(bbbb.jpeg);
+      background-size: 325px;
+
+    }
+
+    h3 {
+      letter-spacing: 2px;
+      color: #6b7280;
+      margin-bottom: 20px;
+    }
+
+    .count {
+      font-size: 80px;
+      color: #10b981;
+      margin: 20px 0;
+      font-weight: bold;
+    }
+
+    .buttons {
+      display: flex;
+      gap: 10px;
+      margin-bottom: 15px;
+    }
+
+    button {
+      flex: 1;
+      padding: 10px;
+      border-radius: 10px;
+      border: none;
+      background:transparent;
+      cursor: pointer;
+      font-size: 16px;
+      transition: 0.2s;
+      color: purple;
+      font-family: Georgia, 'Times New Roman', Times, serif;
+    }
+
+    button:hover {
+      background:linear-gradient(147deg,rgb(98, 153, 98),rgb(140, 140, 171));
+    }
+ 
+
+    .reset {
+      width: 100%;
+    }
